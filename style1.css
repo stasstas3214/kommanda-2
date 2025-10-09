@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+}
+
+.hero {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 30vh;
+}
+
+.card-group {
+  display: flex;
+  gap: 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 800px;
+  width: 100%;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 16px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  min-height: 400px;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  display: block;
+  margin: 0 auto 10px;
+  top: 400px;
+}
+
+.button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: none;
+  margin: 0 auto;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.ice-cream {
+  background-color: #f78da7;
+}
+
+.ice-coffee {
+  background-color: #d8bfa2;
+}
+
+.milkshake {
+  background-color: #8fcf9c;
+}
+
+
+
+
+
+.title-section {
+  text-align: center;
+  margin-bottom: 1px;
+}
+
+.title-section h4 {
+  font-size: 18px;
+  color: #f5a6a6;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.title-section h1 {
+  font-size: 40px;
+  color: #e94256;
+  font-weight: 800;
+  margin: 5px 0 0 0;
+  letter-spacing: 1px;
+}
