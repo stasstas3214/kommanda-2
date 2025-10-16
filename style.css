@@ -19,6 +19,8 @@ header {
   align-items: center;
   padding: 20px 5%;
   flex-wrap: wrap;
+  background-color: #fcd2e2
+ 
 }
 
 .logo {
@@ -70,6 +72,8 @@ nav ul li a:hover {
   padding: 80px 5%;
   flex-wrap: wrap; 
   gap: 40px;
+  background-color: #fcd2e2 !important;
+  
 }
 
 
@@ -124,12 +128,12 @@ nav ul li a:hover {
 }
 
 .eco img {
-  width: 100px;
+  width: 250px;
   margin-right: 15px;
 }
 
 .eco p {
-  font-size: 15px;
+  font-size: 20px;
   max-width: 280px;
   line-height: 1.5;
 }
@@ -157,7 +161,7 @@ nav ul li a:hover {
 }
 
 .icecream {
-  width: 90%;
+  width: 90;
   max-width: 350px;
   position: relative;
   z-index: 1;
@@ -194,13 +198,13 @@ nav ul li a:hover {
 }
 
 .girl img {
-  width: 150px;
+  width: 232px;
   max-width: 40vw;
 }
 
 .girl p {
   color: #d5006d;
-  font-size: 18px;
+  font-size: 180px;
   font-weight: bold;
   margin-top: 10px;
   line-height: 1.2;

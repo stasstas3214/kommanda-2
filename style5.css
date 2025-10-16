@@ -2,85 +2,157 @@ body {
   font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
-  background: #fff;
+  background: linear-gradient(to bottom, #ffe9ef, #ffffff);
   color: #333;
 }
 
-
+/* === LOCATIONS === */
 .locations {
   display: flex;
   justify-content: center;
   gap: 30px;
   margin-top: 80px;
+  flex-wrap: wrap;
 }
 
 .location {
   background: #fff;
-  border-radius: 15px;
-  padding: 30px;
-  width: 260px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 280px;
+  box-shadow: 0 15px 40px rgba(255, 105, 135, 0.15);
   text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.location:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(255, 105, 135, 0.25);
+}
+
+/* === LABEL === */
 .label {
   display: inline-block;
-  padding: 6px 12px;
-  border-radius: 6px;
+  padding: 7px 15px;
+  border-radius: 8px;
   font-size: 12px;
   color: #fff;
   margin-bottom: 10px;
+  font-weight: 600;
 }
 
 .label.cafe {
-  background: #f9bdbd;
+  background: #f9cfcf;
+  color: #a53c3c;
 }
 
 .label.truck {
-  background: #a8e6cf;
+  background: #d6f5e1;
+  color: #267347;
+}
+
+/* === TEXT === */
+.locations-h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.location p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.location-hr {
+  border: none;
+  border-bottom: 1px solid #eee;
+  margin: 15px 0;
 }
 
 .time {
   font-size: 14px;
-  margin-top: 10px;
+  color: #444;
 }
 
-.phone, .email {
+.time strong {
+  color: #000;
+}
+
+.time br + strong {
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.time br + br + strong {
+  margin-top: 15px;
+}
+
+/* рожевий колір годин */
+.time {
+  line-height: 1.6;
+}
+
+.time br + br {
+  margin-bottom: 5px;
+}
+
+.time span,
+.time p {
+  color: #ff7a9a;
+}
+
+/* === CONTACT INFO === */
+.locations-div {
+  margin-top: 15px;
+}
+
+.phone,
+.email {
   color: #777;
   font-size: 13px;
 }
 
-
+/* === BUTTONS === */
 .buttons {
   text-align: center;
-  margin: 30px 0 80px;
+  margin: 50px 0 80px;
 }
 
 .btn {
   border: none;
   border-radius: 25px;
-  padding: 10px 25px;
+  padding: 12px 30px;
   font-weight: 600;
   cursor: pointer;
   margin: 5px;
+  transition: 0.3s;
 }
 
 .btn.red {
   background: #ff3366;
-  color: white;
+  color: #fff;
+}
+
+.btn.red:hover {
+  background: #ff004c;
 }
 
 .btn.white {
-  background: white;
+  background: #fff;
   color: #ff3366;
   border: 2px solid #ff3366;
 }
 
+.btn.white:hover {
+  background: #ff3366;
+  color: #fff;
+}
 
+/* === FOOTER === */
 .footer {
   background: #fff1f4;
   padding: 60px 80px 30px;
-  position: relative;
 }
 
 .footer-content {
@@ -88,10 +160,6 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   flex-wrap: wrap;
-}
-
-.footer-left {
-  text-align: left;
 }
 
 .footer-left .made {

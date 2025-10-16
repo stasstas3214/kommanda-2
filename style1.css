@@ -5,7 +5,7 @@ body {
 }
 
 .hero {
-  padding: 60px 20px;
+  padding: 20px;
   background-color: #ffffff;
   display: flex;
   justify-content: center;
@@ -13,30 +13,38 @@ body {
   min-height: 30vh;
 }
 
+.container {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 0 200px;
+}
+
 .card-group {
   display: flex;
-  gap: 20px;
-  background-color: #ffffff;
-  border-radius: 20px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-  padding: 30px;
-  max-width: 800px;
-  width: 100%;
   justify-content: center;
-  align-items: stretch;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: nowrap; /* <── всі картки в одному рядку */
+  overflow-x: auto;  /* <── якщо екран замалий, можна прокручувати */
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .card {
-  flex: 1;
-  padding: 20px;
+  flex: 0 0 335px; /* <── фіксована ширина, без розтягування */
+  height: 735px;
   border-radius: 16px;
   color: #fff;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   text-align: center;
-  min-height: 400px;
+  padding: 20px;
+  box-sizing: border-box;
 }
+
 
 .card h2 {
   font-size: 22px;
@@ -52,12 +60,8 @@ body {
 .card img {
   max-width: 100%;
   height: auto;
-  border: none;
-  box-shadow: none;
-  border-radius: 0;
   display: block;
   margin: 0 auto 10px;
-  top: 400px;
 }
 
 .button {
@@ -88,17 +92,14 @@ body {
   background-color: #8fcf9c;
 }
 
-
-
-
-
 .title-section {
+   margin-top: 80px;
   text-align: center;
-  margin-bottom: 1px;
+  margin-bottom: 10px;
 }
 
 .title-section h4 {
-  font-size: 18px;
+  font-size: 38px;
   color: #f5a6a6;
   letter-spacing: 2px;
   font-weight: 700;
@@ -106,7 +107,7 @@ body {
 }
 
 .title-section h1 {
-  font-size: 40px;
+  font-size: 70px;
   color: #e94256;
   font-weight: 800;
   margin: 5px 0 0 0;
